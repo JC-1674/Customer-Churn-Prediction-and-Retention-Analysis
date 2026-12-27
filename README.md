@@ -1,18 +1,20 @@
 # Customer Churn Prediction and Retention Analysis
 
-## Table of Contents:
-1	Project Overview	
-2	Business Problem	
-3	Dataset	
-4	Exploratory Data Analysis	
-5	Feature Engineering and Preprocessing	
-6	Model Development	
-7	Model Evaluation	
-8	Model Interpretation	
-9	Interactive Application	
-10	Testing	
-11	Installation and Usage	
-12	Limitations and Future Improvements	
+## Table of Contents
+
+1. [Project Overview](#project-overview)
+2. [Business Problem](#business-problem)
+3. [Dataset](#dataset)
+4. [Exploratory Data Analysis](#exploratory-data-analysis)
+5. [Feature Engineering and Preprocessing](#feature-engineering-and-preprocessing)
+6. [Model Development](#model-development)
+7. [Model Evaluation](#model-evaluation)
+8. [Model Interpretation](#model-interpretation)
+9. [Interactive Application](#interactive-application)
+10. [Application Screenshots](#application-screenshots)
+11. [Testing](#testing)
+12. [Installation and Usage](#installation-and-usage)
+13. [Limitations and Future Improvements](#limitations-and-future-improvements)
 
 ## 1. Project Overview
 
@@ -395,7 +397,7 @@ Customer-Churn-Prediction-and-Retention-Analysis/
 ├── requirements.txt
 └── README.md
 
-## Application Screenshots
+## 10. Application Screenshots
 
 ### Customer Input Form
 
@@ -407,7 +409,7 @@ The application allows users to enter customer demographics, subscribed services
 
 After submitting the form, users receive an estimated churn probability and a predicted classification based on the selected threshold.
 
-![Churn Prediction Results](screenshots/prediction_result.png)
+![Churn Prediction Results](screenshots/prediction_results.png)
 
 ### Application Features
 
@@ -438,7 +440,7 @@ Streamlit will launch the application in a local browser window, allowing users 
 
 The application is intended as a demonstration of the trained model rather than a production-ready customer retention system.
 
-## 10. Testing
+## 11. Testing
 
 Automated tests were added using `pytest` to verify important parts of the project's preprocessing, training, and prediction functionality.
 
@@ -475,7 +477,7 @@ The complete test suite currently contains **8 automated tests**, all of which p
 
 These tests help verify that the core preprocessing, training setup, and prediction functionality behave as expected. They do not guarantee model accuracy or replace evaluation on unseen data.
 
-## 11. Installation and Usage
+## 12. Installation and Usage
 
 ### Prerequisites
 
@@ -536,7 +538,7 @@ python -m pytest -v
 
 The tests cover preprocessing, model training setup, and prediction behavior.
 
-## 12. Limitations and Future Improvements
+## 13. Limitations and Future Improvements
 
 ### Limitations
 
